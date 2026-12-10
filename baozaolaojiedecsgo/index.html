@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴躁老姐的csgo_暴躁老姐的csgo教学频道_暴躁老姐的csgo战术解析</title>
+<meta name="description" content="暴躁老姐的csgo，专注CSGO进阶教学与实战复盘。暴躁老姐的csgo带来枪法训练、投掷物教学、残局思路与服务器推荐，陪你从菜鸟打到高分段。">
+<meta name="keywords" content="暴躁老姐的csgo,CSGO教学,CSGO战术,CSGO枪法,CSGO投掷物">
+<link rel="canonical" href="https://www.baozhaolaozie-csgo.com/">
+<meta property="og:title" content="暴躁老姐的csgo_暴躁老姐的csgo教学频道_暴躁老姐的csgo战术解析">
+<meta property="og:description" content="暴躁老姐的csgo，专注CSGO进阶教学与实战复盘，枪法、投掷物、残局思路一站掌握。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "暴躁老姐的csgo",
+  "url": "https://www.baozhaolaozie-csgo.com/",
+  "description": "暴躁老姐的csgo，专注CSGO进阶教学与实战复盘的战术内容品牌。",
+  "slogan": "骂归骂，枪要准",
+  "foundingDate": "2021-06-18",
+  "sameAs": [
+    "https://www.baozhaolaozie-csgo.com/bilibili",
+    "https://www.baozhaolaozie-csgo.com/douyin"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#ff4d3d;
+  --brand-deep:#c9302c;
+  --brand-soft:#ffe3df;
+  --ink:#1b2030;
+  --ink-2:#3a425a;
+  --muted:#6b7385;
+  --line:#e3e6ee;
+  --bg:#f7f8fc;
+  --bg-2:#eef1f9;
+  --white:#ffffff;
+  --accent:#2b6cb0;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,32,48,.09);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul,ol{margin:0 0 1em;padding-left:1.3em;color:var(--ink-2)}
+li{margin-bottom:.4em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--white);padding:10px 16px;border-radius:8px;z-index:999}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:18px;min-height:66px;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--ink);letter-spacing:.5px;
+  display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(255,77,61,.35);
+}
+.logo em{font-style:normal;color:var(--brand-deep)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid #f6c3bd;color:var(--brand-deep);
+  border-radius:10px;padding:8px 12px;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.nav-links{display:flex;gap:4px;align-items:center;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.18s;
+}
+.nav-links a:hover{background:var(--bg-2);color:var(--brand-deep);text-decoration:none}
+.nav-links a.active{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(255,77,61,.20),transparent 62%),
+    radial-gradient(700px 360px at 6% 110%,rgba(43,108,176,.16),transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(36px,6vw,72px) 0 clamp(38px,6vw,66px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--white);border:1px solid #f6c3bd;color:var(--brand-deep);
+  border-radius:999px;padding:6px 14px;font-size:.83rem;font-weight:700;margin-bottom:16px;
+  box-shadow:0 4px 12px rgba(255,77,61,.10);
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(255,77,61,.18)}
+.hero h1{margin-bottom:.4em}
+.hero h1 span{color:var(--brand-deep)}
+.hero-sub{font-size:1.05rem;color:var(--ink-2);max-width:56ch}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:11px;padding:12px 22px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 10px 22px rgba(255,77,61,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px rgba(255,77,61,.36);text-decoration:none;color:#fff}
+.btn-ghost{background:var(--white);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.hero-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-card-body{padding:16px 18px 18px}
+.hero-card-body h2{font-size:1.02rem;margin-bottom:.4em}
+.hero-card-body p{font-size:.9rem;margin-bottom:0;color:var(--muted)}
+.tagline{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{
+  font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:999px;
+  background:var(--bg-2);color:var(--accent);border:1px solid #dbe4f2;
+}
+.chip.hot{background:var(--brand-soft);color:var(--brand-deep);border-color:#f6c3bd}
+
+/* 板块通用 */
+section{padding:clamp(44px,6vw,74px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,3.4vw,38px)}
+.sec-head .kicker{
+  font-size:.83rem;font-weight:800;letter-spacing:2px;color:var(--brand-deep);
+  text-transform:uppercase;margin-bottom:10px;display:block;
+}
+.sec-head p{font-size:1rem;color:var(--muted);margin-bottom:0}
+.alt{background:linear-gradient(180deg,var(--bg-2),#f3f5fb)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(16px,2.2vw,26px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);transition:.24s;position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd6e6}
+.card h3{margin-bottom:.5em;color:var(--ink);display:flex;align-items:center;gap:9px}
+.card h3 .num{
+  width:26px;height:26px;flex:0 0 auto;border-radius:8px;display:grid;place-items:center;
+  font-size:.78rem;background:var(--brand-soft);color:var(--brand-deep);font-weight:800;
+}
+.card p{margin-bottom:.7em;font-size:.95rem}
+.card p:last-child{margin-bottom:0}
+.card .meta{font-size:.82rem;color:var(--muted);margin-top:10px;display:flex;gap:12px;flex-wrap:wrap}
+.icon-badge{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:1.1rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:14px;font-weight:800;
+}
+
+/* 教学图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3.6vw,48px);align-items:center}
+.split img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+.figure-note{font-size:.82rem;color:var(--muted);margin-top:10px;text-align:center}
+
+/* 地图标签筛选 */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.filter-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.map-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.24s;display:flex;flex-direction:column}
+.map-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.map-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.map-card-body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+.map-card-body h3{margin-bottom:.35em;font-size:1.05rem}
+.map-card-body p{font-size:.9rem;color:var(--muted);flex:1}
+.map-card .meta{font-size:.8rem;color:var(--muted);margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.hide{display:none !important}
+
+/* 评论/互动 */
+.action-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink-2);border-radius:999px;padding:7px 15px;
+  font-size:.86rem;font-weight:700;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--brand-soft);border-color:#f6c3bd;color:var(--brand-deep)}
+.icon-btn.saved{background:#e8f0fb;border-color:#c5d9f2;color:var(--accent)}
+
+/* 复盘列表 */
+.review-list{display:grid;gap:14px}
+.review{
+  display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px;transition:.2s;
+}
+.review:hover{border-color:#cfd6e6;box-shadow:0 6px 18px rgba(27,32,48,.06)}
+.review .idx{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),#fff);color:var(--brand-deep);
+  font-weight:800;font-size:.95rem;border:1px solid #f6d4d0;
+}
+.review h3{font-size:1rem;margin-bottom:.15em}
+.review p{font-size:.88rem;color:var(--muted);margin:0}
+.review .rt{font-size:.78rem;color:var(--muted);white-space:nowrap;text-align:right}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:16px 20px;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .chev{transition:.22s;color:var(--brand-deep);font-weight:800;flex:0 0 auto}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* 订阅条 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#8f2320 55%,#5c1a1c);
+  color:#fff;border-radius:20px;padding:clamp(26px,4vw,46px);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(20px,3vw,40px);align-items:center;
+  box-shadow:0 20px 44px rgba(201,48,44,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.35em}
+.cta-band p{color:#ffd9d5;margin-bottom:0}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 190px;min-width:0;padding:12px 16px;border-radius:11px;border:1px solid #f0908a;
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#ffcbc6}
+.cta-form input:focus{outline:2px solid #fff;background:rgba(255,255,255,.22)}
+.cta-form button{background:#fff;color:var(--brand-deep);border:none;border-radius:11px;padding:12px 22px;font-weight:800;cursor:pointer;font-family:inherit;transition:.18s}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(0,0,0,.2)}
+
+/* 页脚 */
+footer{background:#151a26;color:#a9b2c6;padding:clamp(36px,5vw,60px) 0 26px;margin-top:20px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3vw,40px)}
+footer p{color:#a9b2c6;font-size:.9rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer ul li{margin-bottom:.5em}
+footer a{color:#c4cbdc;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #2a3142;margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#7c869c}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.25s;z-index:200;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(201,48,44,.4);opacity:0;visibility:hidden;transition:.25s;z-index:150;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);transform:translateY(-3px)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,20,32,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:20px;z-index:300;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5em}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .btn{margin-top:8px}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:560px}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    padding:8px 0 14px;border-top:1px solid var(--line);margin-top:6px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 12px}
+  .g3,.g2{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  .review{grid-template-columns:auto 1fr;gap:12px}
+  .review .rt{grid-column:2;text-align:left}
+  .hero-stats{gap:18px}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (min-width:1025px){
+  .nav-links{display:flex !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="暴躁老姐的csgo 首页">
+      <span class="logo-mark" aria-hidden="true">爆</span>
+      <span>暴躁老姐的<em>csgo</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">频道介绍</a></li>
+        <li><a href="#training">枪法训练</a></li>
+        <li><a href="#maps">地图战术</a></li>
+        <li><a href="#review">实战复盘</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>暴躁老姐的csgo · 战术内容品牌</span>
+        <h1>暴躁老姐的csgo：<span>嘴硬手更硬</span>的进阶陪练</h1>
+        <p class="hero-sub">暴躁老姐的csgo不是喊口号的教学号，而是把每一发子弹、每一颗烟都拆开讲透的实战栏目。从白银的迷茫到大师的稳定，暴躁老姐的csgo用复盘、训练清单和地图细节，帮你在排位里少走三年弯路。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#training">开始枪法训练</a>
+          <a class="btn btn-ghost" href="#review">看实战复盘</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><span>期暴躁老姐的csgo复盘</span></div>
+          <div><strong>46万</strong><span>训练营关注人数</span></div>
+          <div><strong>7年</strong><span>持续更新战术内容</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70"
+             alt="暴躁老姐的csgo实地拍摄：选手在训练室中进行CSGO枪法训练" loading="eager" width="900" height="563">
+        <div class="hero-card-body">
+          <h2>本周主推：Dust2 中门快攻节奏</h2>
+          <p>暴躁老姐的csgo用 12 分钟拆解中门控制权的四套变化，包含道具顺序与架枪位选择。</p>
+          <div class="tagline">
+            <span class="chip hot">热门</span>
+            <span class="chip">投掷物</span>
+            <span class="chip">残局思路</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">频道介绍</span>
+        <h2>暴躁老姐的csgo，到底在讲什么</h2>
+        <p>暴躁老姐的csgo是一个把“骂人”变成方法论的内容品牌：情绪是真的，数据也是真的。我们希望每位观众关掉视频后，能立刻打开练习地图做三十分钟有效训练。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">枪</div>
+          <h3>枪法的可复制性</h3>
+          <p>暴躁老姐的csgo坚持把枪法拆成灵敏度、预瞄、急停、拉枪四段。每一段都有可量化的练习指标，不靠玄学手感，靠的是每天固定时长的重复。观众照着清单练，两周内大多能明显减少贴脸空枪。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">图</div>
+          <h3>地图的空间记忆</h3>
+          <p>暴躁老姐的csgo在每张地图上标注了超过 60 个常用点位，从出生点到包点路线全都编号。你不需要死记硬背，只要在复盘时对照编号，就能迅速理解队友为什么那样站位，以及自己该怎么补位。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">心</div>
+          <h3>心态与沟通</h3>
+          <p>暴躁老姐的csgo坦率承认：这游戏会把人的耐心磨掉。所以我们单独做了沟通模板，帮你用最短的报点传达最准的信息，避免队内互相消耗。情绪管理不是鸡汤，是能救回一局的实用技能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="training">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">枪法训练</span>
+        <h2>暴躁老姐的csgo训练清单</h2>
+        <p>这套清单是暴躁老姐的csgo在校队训练时整理出来的，适合每天投入 40 到 60 分钟的玩家。顺序不要打乱，先稳后快。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70"
+               alt="暴躁老姐的csgo训练场景：玩家在显示器前进行CSGO预瞄与急停练习" loading="lazy" width="900" height="600">
+          <p class="figure-note">暴躁老姐的csgo日常训练室，固定时段保持同样姿势与距离。</p>
+        </div>
+        <div>
+          <h3>第一段：静态预瞄（10 分钟）</h3>
+          <p>在地图里贴着墙走，准星始终保持在对手头部可能出现的高度。暴躁老姐的csgo强调一个细节：鼠标不要抖，宁可慢半拍，也不要让准星在拐角处乱飘。</p>
+          <h3>第二段：急停射击（15 分钟）</h3>
+          <p>用反向轻点配合蹲起，练习在移动中停稳再开火。暴躁老姐的csgo的判定标准是连续 20 次前五发不脱靶，达标后再提升移动速度。</p>
+          <h3>第三段：拉枪与转身（10 分钟）</h3>
+          <p>对着假想目标做 90 度和 180 度转身，落地瞬间把准星压到胸口位置。暴躁老姐的csgo提醒：转身时手腕放松，全靠小臂带节奏。</p>
+          <h3>第四段：热身对局（15 分钟）</h3>
+          <p>进入死斗模式，只练一种武器。暴躁老姐的csgo不建议热身时换来换去，肌肉记忆需要单一刺激才能固化。</p>
+          <div class="action-row">
+            <button class="icon-btn" data-like="1" aria-pressed="false">👍 有用 <span class="like-count">612</span></button>
+            <button class="icon-btn" data-save="1" aria-pressed="false">☆ 收藏清单</button>
+            <button class="icon-btn" data-copy="1">🔗 复制清单链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="maps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">地图战术</span>
+        <h2>暴躁老姐的csgo地图战术库</h2>
+        <p>按地图筛选，找到你最近常输的那一张。暴躁老姐的csgo为每张地图准备了进攻、防守和残局三组内容，点开标签直接过滤。</p>
+      </div>
+      <div class="filters" role="group" aria-label="地图筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="dust2">Dust2</button>
+        <button class="filter-btn" data-filter="mirage">Mirage</button>
+        <button class="filter-btn" data-filter="inferno">Inferno</button>
+        <button class="filter-btn" data-filter="ancient">Ancient</button>
+      </div>
+      <div class="grid g2" id="mapGrid">
+        <article class="map-card" data-cat="dust2">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=800&q=70"
+               alt="暴躁老姐的csgo Dust2 地图战术讲解封面" loading="lazy" width="800" height="450">
+          <div class="map-card-body">
+            <h3>Dust2 中门控制权</h3>
+            <p>暴躁老姐的csgo认为中门就是这张地图的呼吸阀。控制住中门，A 大和 B 洞的转点时间都能压缩到六秒内。文中给出三套道具顺序与两个假动作时机。</p>
+            <div class="meta"><span>进攻战术 · 12 分钟阅读</span><span>更新于 2026-11</span></div>
+          </div>
+        </article>
+        <article class="map-card" data-cat="mirage">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70"
+               alt="暴躁老姐的csgo Mirage 地图中路架枪教学配图" loading="lazy" width="800" height="450">
+          <div class="map-card-body">
+            <h3>Mirage 中路三段架枪</h3>
+            <p>暴躁老姐的csgo把中路拆成近点、窗位、匪口三个阶段。每一段都给了最优架枪高度和退守路线，尤其是窗位，退一步就是生路。</p>
+            <div class="meta"><span>防守战术 · 9 分钟阅读</span><span>更新于 2026-10</span></div>
+          </div>
+        </article>
+        <article class="map-card" data-cat="inferno">
+          <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=70"
+               alt="暴躁老姐的csgo Inferno 香蕉道道具教学配图" loading="lazy" width="800" height="450">
+          <div class="map-card-body">
+            <h3>Inferno 香蕉道博弈</h3>
+            <p>暴躁老姐的csgo用四颗道具讲透香蕉道的争夺：先封退路，再逼位置。文章附上烟雾弹落点对照图，新手也能一次投准。</p>
+            <div class="meta"><span>道具教学 · 11 分钟阅读</span><span>更新于 2026-09</span></div>
+          </div>
+        </article>
+        <article class="map-card" data-cat="ancient">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70"
+               alt="暴躁老姐的csgo Ancient 地图残局处理教学配图" loading="lazy" width="800" height="450">
+          <div class="map-card-body">
+            <h3>Ancient 残局三条线</h3>
+            <p>暴躁老姐的csgo总结这张图的残局公式：听声定位、卡视野、抢时间。三条线里只要守住一条，对手的包点就永远差半秒。</p>
+            <div class="meta"><span>残局思路 · 8 分钟阅读</span><span>更新于 2026-08</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">实战复盘</span>
+        <h2>暴躁老姐的csgo最近复盘了什么</h2>
+        <p>暴躁老姐的csgo每周固定更新三期复盘，从观众投稿的录像里挑出最具代表性的失误，逐帧标注。</p>
+      </div>
+      <div class="review-list">
+        <article class="review">
+          <div class="idx" aria-hidden="true">01</div>
+          <div>
+            <h3>经济局不该硬起</h3>
+            <p>暴躁老姐的csgo指出：连输两局后强行买枪，是最常见的恶性循环。这一期给出三套经济局的省枪站位。</p>
+          </div>
+          <div class="rt">2026-11-28</div>
+        </article>
+        <article class="review">
+          <div class="idx" aria-hidden="true">02</div>
+          <div>
+            <h3>残局一对一的时间感</h3>
+            <p>暴躁老姐的csgo把一次 1v1 拆成十二个时间点，告诉你什么时候该静步、什么时候必须主动开火。</p>
+          </div>
+          <div class="rt">2026-11-21</div>
+        </article>
+        <article class="review">
+          <div class="idx" aria-hidden="true">03</div>
+          <div>
+            <h3>烟雾弹落点差半米</h3>
+            <p>暴躁老姐的csgo用对比画面展示落点偏差如何形成致命空档，并给出三种修正手型。</p>
+          </div>
+          <div class="rt">2026-11-14</div>
+        </article>
+        <article class="review">
+          <div class="idx" aria-hidden="true">04</div>
+          <div>
+            <h3>队内沟通的三句话</h3>
+            <p>暴躁老姐的csgo认为报点不在多而在准：位置、人数、意图。三句话讲完，队友的决策速度能提升明显。</p>
+          </div>
+          <div class="rt">2026-11-07</div>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="icon-btn" data-like="2" aria-pressed="false">👍 为复盘点赞 <span class="like-count">389</span></button>
+        <button class="icon-btn" data-open-modal="author">👤 作者信息</button>
+        <button class="icon-btn" data-open-modal="submit">✍ 投稿复盘</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见疑问</span>
+        <h2>关于暴躁老姐的csgo，大家常问的</h2>
+        <p>以下是暴躁老姐的csgo后台收到最多的问题，点击标题展开答案。</p>
+      </div>
+      <div id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴躁老姐的csgo适合什么段位的玩家？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>暴躁老姐的csgo的内容分成三个难度：入门段讲基础操作和地图记忆，中段讲道具与配合，高段讲残局决策和数据复盘。无论你处于哪个分段，都能找到对应难度的训练清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天需要练多久才能看到效果？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>暴躁老姐的csgo建议每天固定四十到六十分钟，重点在连续性而非时长。分散在三天的二十分钟，远不如连续三天每天二十分钟有效。训练结束记得做一次短复盘，把当天的失误写下来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何投稿自己的录像？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>暴躁老姐的csgo每周开放一次投稿入口，要求提供完整对局录像与简要说明。被选中的录像会获得逐帧复盘，并同步在复盘栏目中公开。投稿入口可在本页底部的加入板块找到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容会实时跟随版本更新吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。暴躁老姐的csgo在每次版本调整后一到两周内更新受影响的地图与武器内容，并标注更新日期。旧内容会保留，但会在文首提醒是否仍然适用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练清单可以分享给队友吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。暴躁老姐的csgo鼓励把清单分享给固定车队，团队统一训练节奏比个人单练效率更高。本站提供一键复制链接按钮，复制后直接发到聊天里即可。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入暴躁老姐的csgo训练营</h2>
+          <p>订阅每周训练简报，获得最新复盘、地图更新提醒和一份可打印的训练打卡表。暴躁老姐的csgo不灌水，每周只发一封。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="email" class="skip">电子邮箱</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>暴躁老姐的csgo</h3>
+        <p>一个把情绪变成方法论的CSGO战术内容品牌。暴躁老姐的csgo相信：真正的进步来自可重复的训练，而不是运气。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#training">枪法训练</a></li>
+          <li><a href="#maps">地图战术</a></li>
+          <li><a href="#review">实战复盘</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <ul>
+          <li><a href="#intro">频道介绍</a></li>
+          <li><a href="#join">训练营订阅</a></li>
+          <li><a href="#" data-copy="2">复制本站链接</a></li>
+          <li><a href="#" data-open-modal="submit">内容投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：team@baozhaolaozie-csgo.com</li>
+          <li>更新时间：每周一、三、五</li>
+          <li>内容版权：暴躁老姐的csgo 所有</li>
+        </ul>
+        <div class="action-row">
+          <button class="icon-btn" data-save="2" aria-pressed="false">☆ 收藏本站</button>
+          <button class="icon-btn" data-like="3" aria-pressed="false">👍 支持 <span class="like-count">1024</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2021–2026 暴躁老姐的csgo · 保留所有权利</span>
+      <span>本页内容为暴躁老姐的csgo原创整理，转载请标注来源</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer=null;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=760){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // 地图筛选
+  var btns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('#mapGrid .map-card');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      var cat=b.getAttribute('data-filter');
+      cards.forEach(function(c){
+        var match=(cat==='all'||c.getAttribute('data-cat')===cat);
+        c.classList.toggle('hide',!match);
+      });
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(span.textContent,10)||0;
+      var on=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      span.textContent=on?(n+1):(n-1);
+      showToast(on?'已点赞，暴躁老姐的csgo感谢支持':'已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      if(on){btn.textContent='★ 已收藏';}else{btn.textContent=btn.getAttribute('data-save')==='1'?'☆ 收藏清单':'☆ 收藏本站';}
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  var pageUrl=window.location.href;
+  document.querySelectorAll('[data-copy]').forEach(function(el){
+    el.addEventListener('click',function(e){
+      if(e) e.preventDefault();
+      function done(){
+        showToast('链接已复制，快分享给队友');
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(pageUrl).then(done).catch(function(){showToast('复制失败，请手动复制地址栏');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=pageUrl;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  // 弹窗
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalData={
+    author:{title:'关于作者',text:'暴躁老姐的csgo主理人，前校队队长，七年战术内容创作者，擅长用数据拆解残局与道具。'},
+    submit:{title:'内容投稿',text:'把完整对局录像与简要说明发送至 team@baozhaolaozie-csgo.com，邮件标题注明“暴躁老姐的csgo投稿”。被选中的录像将获得逐帧复盘。'}
+  };
+  document.querySelectorAll('[data-open-modal]').forEach(function(el){
+    el.addEventListener('click',function(e){
+      if(e) e.preventDefault();
+      var d=modalData[el.getAttribute('data-open-modal')];
+      modalTitle.textContent=d.title;
+      modalText.textContent=d.text;
+      mask.classList.add('show');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // 订阅表单
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('email').value.trim();
+    if(!v||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，训练简报已排队发送');
+    this.reset();
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var navAs=document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,cur='';
+    sections.forEach(function(s){if(s.offsetTop<=pos)cur=s.id;});
+    navAs.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+            </html>
